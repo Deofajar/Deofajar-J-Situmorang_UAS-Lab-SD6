@@ -19,7 +19,6 @@ int main() {
         int current_depth = 1;
         int curr = i;
         
-        // Telusuri ke atas sampai manager = -1
         while (manager[curr] != -1) {
             curr = manager[curr];
             current_depth++;
@@ -33,4 +32,5 @@ int main() {
     cout << max_depth << endl;
 
     return 0;
+
 }
